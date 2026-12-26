@@ -1,8 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:41:06+09:00",
-  "latest_round": 1255,
+  "generated_at": "2026-12-27T02:28:51+09:00",
+  "latest_round": 1256,
   "draws": [
+    {
+      "round": 1256,
+      "date": "2026-12-26",
+      "numbers": [
+        9,
+        10,
+        15,
+        21,
+        23,
+        40
+      ],
+      "bonus": 28,
+      "first_prize_amount": 2011547200,
+      "first_winners": 15,
+      "prizes": [
+        {
+          "rank": 1,
+          "amount": 2011547200,
+          "winners": 15
+        },
+        {
+          "rank": 2,
+          "amount": 66169316,
+          "winners": 76
+        },
+        {
+          "rank": 3,
+          "amount": 1687540,
+          "winners": 2980
+        },
+        {
+          "rank": 4,
+          "amount": 50000,
+          "winners": 160184
+        },
+        {
+          "rank": 5,
+          "amount": 5000,
+          "winners": 2729927
+        }
+      ],
+      "total_sales": 123779558000
+    },
     {
       "round": 1255,
       "date": "2026-12-19",

@@ -1,227 +1,227 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:53:22+09:00",
-  "target_round": 1256,
+  "generated_at": "2026-12-27T02:43:37+09:00",
+  "target_round": 1257,
   "last_round": {
-    "round": 1255,
-    "date": "2026-12-19",
+    "round": 1256,
+    "date": "2026-12-26",
     "numbers": [
-      4,
-      14,
-      16,
+      9,
+      10,
+      15,
+      21,
       23,
-      31,
-      45
+      40
     ],
-    "bonus": 27
+    "bonus": 28
   },
   "games": [
     {
       "rank": 1,
       "numbers": [
-        9,
-        19,
+        7,
+        16,
+        22,
         23,
-        31,
-        32,
-        38
+        30,
+        34
       ],
-      "fitness": 0.8086,
-      "score_sum": 0.8086,
-      "sum": 152,
-      "odd_even": "4:2",
-      "low_high": "2:4"
+      "fitness": 0.8126,
+      "score_sum": 0.8126,
+      "sum": 132,
+      "odd_even": "2:4",
+      "low_high": "3:3"
     },
     {
       "rank": 2,
       "numbers": [
-        3,
-        11,
-        16,
-        23,
-        32,
-        45
+        5,
+        7,
+        9,
+        22,
+        35,
+        44
       ],
-      "fitness": 0.8068,
-      "score_sum": 0.8068,
-      "sum": 130,
+      "fitness": 0.8101,
+      "score_sum": 0.8101,
+      "sum": 122,
       "odd_even": "4:2",
-      "low_high": "3:3"
+      "low_high": "4:2"
     },
     {
       "rank": 3,
       "numbers": [
-        6,
-        14,
-        23,
-        35,
-        40,
-        41
+        4,
+        9,
+        10,
+        22,
+        37,
+        42
       ],
-      "fitness": 0.805,
-      "score_sum": 0.805,
-      "sum": 159,
-      "odd_even": "3:3",
-      "low_high": "2:4"
+      "fitness": 0.8095,
+      "score_sum": 0.8095,
+      "sum": 124,
+      "odd_even": "2:4",
+      "low_high": "4:2"
     },
     {
       "rank": 4,
       "numbers": [
-        4,
+        2,
         6,
         10,
-        15,
-        25,
-        43
+        23,
+        33,
+        35
       ],
-      "fitness": 0.8027,
-      "score_sum": 0.8027,
-      "sum": 103,
+      "fitness": 0.8048,
+      "score_sum": 0.8048,
+      "sum": 109,
       "odd_even": "3:3",
-      "low_high": "4:2"
+      "low_high": "3:3"
     },
     {
       "rank": 5,
       "numbers": [
         4,
-        11,
+        5,
         19,
-        25,
-        38,
-        40
+        24,
+        30,
+        36
       ],
-      "fitness": 0.8022,
-      "score_sum": 0.8022,
-      "sum": 137,
-      "odd_even": "3:3",
+      "fitness": 0.8027,
+      "score_sum": 0.8027,
+      "sum": 118,
+      "odd_even": "2:4",
       "low_high": "3:3"
     }
   ],
   "number_scores": [
     {
       "number": 1,
-      "score": 0.1319,
+      "score": 0.1315,
       "models": {
-        "weighted": 0.1334,
-        "xgboost": 0.1334,
-        "bayes": 0.1505,
-        "markov": 0.1393
+        "weighted": 0.1333,
+        "xgboost": 0.1337,
+        "bayes": 0.1477,
+        "markov": 0.1407
       },
       "total_count": 172,
       "recent_10": 1,
-      "current_gap": 5,
+      "current_gap": 6,
       "max_gap": 36
     },
     {
       "number": 2,
-      "score": 0.1338,
+      "score": 0.134,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1332,
-        "bayes": 0.128,
-        "markov": 0.1304
+        "weighted": 0.1336,
+        "xgboost": 0.1322,
+        "bayes": 0.1258,
+        "markov": 0.1318
       },
       "total_count": 158,
       "recent_10": 1,
-      "current_gap": 6,
+      "current_gap": 7,
       "max_gap": 48
     },
     {
       "number": 3,
-      "score": 0.1317,
+      "score": 0.1292,
       "models": {
-        "weighted": 0.1336,
-        "xgboost": 0.1333,
-        "bayes": 0.1304,
-        "markov": 0.1682
+        "weighted": 0.1337,
+        "xgboost": 0.1331,
+        "bayes": 0.1552,
+        "markov": 0.1693
       },
       "total_count": 172,
       "recent_10": 0,
-      "current_gap": 25,
+      "current_gap": 26,
       "max_gap": 28
     },
     {
       "number": 4,
-      "score": 0.1342,
+      "score": 0.1339,
       "models": {
-        "weighted": 0.1333,
+        "weighted": 0.1334,
         "xgboost": 0.1339,
-        "bayes": 0.1211,
-        "markov": 0.1303
+        "bayes": 0.1259,
+        "markov": 0.1317
       },
       "total_count": 165,
       "recent_10": 1,
-      "current_gap": 0,
+      "current_gap": 1,
       "max_gap": 35
     },
     {
       "number": 5,
-      "score": 0.133,
+      "score": 0.1346,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1335,
-        "bayes": 0.1363,
-        "markov": 0.1346
+        "weighted": 0.1337,
+        "xgboost": 0.1344,
+        "bayes": 0.1154,
+        "markov": 0.1359
       },
       "total_count": 155,
       "recent_10": 1,
-      "current_gap": 5,
+      "current_gap": 6,
       "max_gap": 73
     },
     {
       "number": 6,
-      "score": 0.1341,
+      "score": 0.1328,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1335,
-        "bayes": 0.123,
-        "markov": 0.1302
+        "weighted": 0.1336,
+        "xgboost": 0.1337,
+        "bayes": 0.1399,
+        "markov": 0.1316
       },
       "total_count": 167,
       "recent_10": 1,
-      "current_gap": 2,
+      "current_gap": 3,
       "max_gap": 37
     },
     {
       "number": 7,
-      "score": 0.1334,
+      "score": 0.133,
       "models": {
         "weighted": 0.1336,
-        "xgboost": 0.133,
-        "bayes": 0.1323,
-        "markov": 0.1327
+        "xgboost": 0.1333,
+        "bayes": 0.1355,
+        "markov": 0.1342
       },
       "total_count": 171,
       "recent_10": 0,
-      "current_gap": 14,
+      "current_gap": 15,
       "max_gap": 38
     },
     {
       "number": 8,
-      "score": 0.134,
+      "score": 0.1339,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1333,
-        "bayes": 0.1272,
-        "markov": 0.127
+        "weighted": 0.1336,
+        "xgboost": 0.1329,
+        "bayes": 0.1292,
+        "markov": 0.1284
       },
       "total_count": 159,
       "recent_10": 1,
-      "current_gap": 8,
+      "current_gap": 9,
       "max_gap": 28
     },
     {
       "number": 9,
-      "score": 0.1356,
+      "score": 0.1378,
       "models": {
-        "weighted": 0.1337,
-        "xgboost": 0.133,
-        "bayes": 0.1115,
-        "markov": 0.1191
+        "weighted": 0.1335,
+        "xgboost": 0.1344,
+        "bayes": 0.1091,
+        "markov": 0.1038
       },
-      "total_count": 138,
-      "recent_10": 1,
-      "current_gap": 3,
+      "total_count": 139,
+      "recent_10": 2,
+      "current_gap": 0,
       "max_gap": 49
     },
     {
@@ -229,513 +229,513 @@
       "score": 0.1334,
       "models": {
         "weighted": 0.1335,
-        "xgboost": 0.1332,
-        "bayes": 0.1332,
-        "markov": 0.1316
+        "xgboost": 0.1334,
+        "bayes": 0.1401,
+        "markov": 0.1231
       },
-      "total_count": 163,
-      "recent_10": 0,
-      "current_gap": 13,
+      "total_count": 164,
+      "recent_10": 1,
+      "current_gap": 0,
       "max_gap": 46
     },
     {
       "number": 11,
-      "score": 0.133,
+      "score": 0.1324,
       "models": {
         "weighted": 0.1334,
-        "xgboost": 0.1334,
-        "bayes": 0.1239,
-        "markov": 0.1506
+        "xgboost": 0.1331,
+        "bayes": 0.1278,
+        "markov": 0.1522
       },
       "total_count": 169,
       "recent_10": 1,
-      "current_gap": 6,
+      "current_gap": 7,
       "max_gap": 40
     },
     {
       "number": 12,
-      "score": 0.1319,
+      "score": 0.131,
       "models": {
-        "weighted": 0.1334,
-        "xgboost": 0.1331,
-        "bayes": 0.1456,
-        "markov": 0.1452
+        "weighted": 0.1332,
+        "xgboost": 0.1326,
+        "bayes": 0.1505,
+        "markov": 0.1468
       },
       "total_count": 181,
       "recent_10": 1,
-      "current_gap": 2,
+      "current_gap": 3,
       "max_gap": 30
     },
     {
       "number": 13,
-      "score": 0.1316,
+      "score": 0.1314,
       "models": {
-        "weighted": 0.1333,
-        "xgboost": 0.1332,
-        "bayes": 0.1427,
-        "markov": 0.154
+        "weighted": 0.1335,
+        "xgboost": 0.1327,
+        "bayes": 0.1377,
+        "markov": 0.1557
       },
       "total_count": 184,
       "recent_10": 0,
-      "current_gap": 11,
+      "current_gap": 12,
       "max_gap": 33
     },
     {
       "number": 14,
-      "score": 0.1312,
+      "score": 0.131,
       "models": {
-        "weighted": 0.133,
-        "xgboost": 0.1336,
-        "bayes": 0.1402,
-        "markov": 0.1658
+        "weighted": 0.1327,
+        "xgboost": 0.1348,
+        "bayes": 0.1321,
+        "markov": 0.1676
       },
       "total_count": 175,
       "recent_10": 3,
-      "current_gap": 0,
+      "current_gap": 1,
       "max_gap": 38
     },
     {
       "number": 15,
-      "score": 0.1322,
+      "score": 0.1316,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1336,
+        "weighted": 0.1334,
+        "xgboost": 0.1334,
         "bayes": 0.152,
-        "markov": 0.131
+        "markov": 0.1357
       },
-      "total_count": 170,
-      "recent_10": 0,
-      "current_gap": 20,
+      "total_count": 171,
+      "recent_10": 1,
+      "current_gap": 0,
       "max_gap": 37
     },
     {
       "number": 16,
-      "score": 0.1366,
+      "score": 0.1377,
       "models": {
-        "weighted": 0.1325,
-        "xgboost": 0.1336,
-        "bayes": 0.1337,
-        "markov": 0.0819
+        "weighted": 0.1324,
+        "xgboost": 0.1341,
+        "bayes": 0.1327,
+        "markov": 0.0828
       },
       "total_count": 175,
-      "recent_10": 5,
-      "current_gap": 0,
+      "recent_10": 4,
+      "current_gap": 1,
       "max_gap": 39
     },
     {
       "number": 17,
-      "score": 0.1325,
+      "score": 0.1321,
       "models": {
-        "weighted": 0.1336,
+        "weighted": 0.1338,
         "xgboost": 0.1334,
-        "bayes": 0.1382,
-        "markov": 0.1412
+        "bayes": 0.1396,
+        "markov": 0.1422
       },
       "total_count": 171,
       "recent_10": 0,
-      "current_gap": 29,
+      "current_gap": 30,
       "max_gap": 39
     },
     {
       "number": 18,
-      "score": 0.1316,
+      "score": 0.1308,
       "models": {
-        "weighted": 0.1327,
-        "xgboost": 0.1336,
-        "bayes": 0.1464,
-        "markov": 0.149
+        "weighted": 0.1326,
+        "xgboost": 0.1346,
+        "bayes": 0.1474,
+        "markov": 0.1514
       },
       "total_count": 183,
       "recent_10": 3,
-      "current_gap": 4,
+      "current_gap": 5,
       "max_gap": 57
     },
     {
       "number": 19,
-      "score": 0.1324,
+      "score": 0.1316,
       "models": {
-        "weighted": 0.1331,
-        "xgboost": 0.133,
-        "bayes": 0.1356,
-        "markov": 0.1461
+        "weighted": 0.133,
+        "xgboost": 0.1328,
+        "bayes": 0.1407,
+        "markov": 0.1477
       },
       "total_count": 173,
       "recent_10": 2,
-      "current_gap": 3,
+      "current_gap": 4,
       "max_gap": 41
     },
     {
       "number": 20,
-      "score": 0.1326,
+      "score": 0.1334,
       "models": {
-        "weighted": 0.1334,
-        "xgboost": 0.1331,
-        "bayes": 0.142,
-        "markov": 0.1351
+        "weighted": 0.1335,
+        "xgboost": 0.1326,
+        "bayes": 0.1282,
+        "markov": 0.1365
       },
       "total_count": 173,
       "recent_10": 1,
-      "current_gap": 2,
+      "current_gap": 3,
       "max_gap": 27
     },
     {
       "number": 21,
-      "score": 0.1349,
+      "score": 0.1332,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1334,
-        "bayes": 0.1196,
-        "markov": 0.121
+        "weighted": 0.1333,
+        "xgboost": 0.1339,
+        "bayes": 0.1381,
+        "markov": 0.1279
       },
-      "total_count": 168,
-      "recent_10": 1,
-      "current_gap": 8,
+      "total_count": 169,
+      "recent_10": 2,
+      "current_gap": 0,
       "max_gap": 37
     },
     {
       "number": 22,
-      "score": 0.1335,
+      "score": 0.1374,
       "models": {
-        "weighted": 0.1333,
-        "xgboost": 0.133,
-        "bayes": 0.1256,
-        "markov": 0.1394
+        "weighted": 0.1335,
+        "xgboost": 0.1315,
+        "bayes": 0.1125,
+        "markov": 0.1062
       },
       "total_count": 148,
-      "recent_10": 2,
-      "current_gap": 8,
+      "recent_10": 1,
+      "current_gap": 9,
       "max_gap": 50
     },
     {
       "number": 23,
-      "score": 0.1378,
+      "score": 0.1384,
       "models": {
-        "weighted": 0.1329,
-        "xgboost": 0.1336,
-        "bayes": 0.1187,
-        "markov": 0.0805
+        "weighted": 0.1327,
+        "xgboost": 0.1344,
+        "bayes": 0.1269,
+        "markov": 0.0814
       },
-      "total_count": 153,
+      "total_count": 154,
       "recent_10": 4,
       "current_gap": 0,
       "max_gap": 48
     },
     {
       "number": 24,
-      "score": 0.1316,
-      "models": {
-        "weighted": 0.1332,
-        "xgboost": 0.1334,
-        "bayes": 0.162,
-        "markov": 0.1308
-      },
-      "total_count": 170,
-      "recent_10": 2,
-      "current_gap": 1,
-      "max_gap": 41
-    },
-    {
-      "number": 25,
-      "score": 0.1346,
-      "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1331,
-        "bayes": 0.1244,
-        "markov": 0.1202
-      },
-      "total_count": 155,
-      "recent_10": 1,
-      "current_gap": 6,
-      "max_gap": 53
-    },
-    {
-      "number": 26,
-      "score": 0.1336,
-      "models": {
-        "weighted": 0.1336,
-        "xgboost": 0.1331,
-        "bayes": 0.1286,
-        "markov": 0.133
-      },
-      "total_count": 166,
-      "recent_10": 0,
-      "current_gap": 11,
-      "max_gap": 33
-    },
-    {
-      "number": 27,
-      "score": 0.1325,
-      "models": {
-        "weighted": 0.133,
-        "xgboost": 0.133,
-        "bayes": 0.1398,
-        "markov": 0.1386
-      },
-      "total_count": 184,
-      "recent_10": 3,
-      "current_gap": 5,
-      "max_gap": 43
-    },
-    {
-      "number": 28,
-      "score": 0.1335,
-      "models": {
-        "weighted": 0.1331,
-        "xgboost": 0.1334,
-        "bayes": 0.1276,
-        "markov": 0.1361
-      },
-      "total_count": 161,
-      "recent_10": 3,
-      "current_gap": 3,
-      "max_gap": 38
-    },
-    {
-      "number": 29,
-      "score": 0.1336,
-      "models": {
-        "weighted": 0.1334,
-        "xgboost": 0.1334,
-        "bayes": 0.1279,
-        "markov": 0.1329
-      },
-      "total_count": 157,
-      "recent_10": 1,
-      "current_gap": 4,
-      "max_gap": 34
-    },
-    {
-      "number": 30,
-      "score": 0.1337,
-      "models": {
-        "weighted": 0.1337,
-        "xgboost": 0.1333,
-        "bayes": 0.135,
-        "markov": 0.1228
-      },
-      "total_count": 158,
-      "recent_10": 0,
-      "current_gap": 27,
-      "max_gap": 41
-    },
-    {
-      "number": 31,
-      "score": 0.1327,
+      "score": 0.132,
       "models": {
         "weighted": 0.1333,
-        "xgboost": 0.1333,
-        "bayes": 0.1406,
-        "markov": 0.1341
+        "xgboost": 0.1329,
+        "bayes": 0.1444,
+        "markov": 0.1377
       },
-      "total_count": 172,
-      "recent_10": 1,
-      "current_gap": 0,
-      "max_gap": 29
-    },
-    {
-      "number": 32,
-      "score": 0.136,
-      "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1332,
-        "bayes": 0.1138,
-        "markov": 0.1101
-      },
-      "total_count": 148,
+      "total_count": 170,
       "recent_10": 1,
       "current_gap": 2,
       "max_gap": 41
     },
     {
-      "number": 33,
-      "score": 0.1328,
+      "number": 25,
+      "score": 0.1348,
+      "models": {
+        "weighted": 0.1335,
+        "xgboost": 0.1327,
+        "bayes": 0.1256,
+        "markov": 0.1215
+      },
+      "total_count": 155,
+      "recent_10": 1,
+      "current_gap": 7,
+      "max_gap": 53
+    },
+    {
+      "number": 26,
+      "score": 0.133,
+      "models": {
+        "weighted": 0.1338,
+        "xgboost": 0.1333,
+        "bayes": 0.1347,
+        "markov": 0.1344
+      },
+      "total_count": 166,
+      "recent_10": 0,
+      "current_gap": 12,
+      "max_gap": 33
+    },
+    {
+      "number": 27,
+      "score": 0.1324,
+      "models": {
+        "weighted": 0.1331,
+        "xgboost": 0.133,
+        "bayes": 0.1359,
+        "markov": 0.142
+      },
+      "total_count": 184,
+      "recent_10": 2,
+      "current_gap": 6,
+      "max_gap": 43
+    },
+    {
+      "number": 28,
+      "score": 0.1341,
       "models": {
         "weighted": 0.1332,
-        "xgboost": 0.1336,
-        "bayes": 0.1335,
-        "markov": 0.1412
+        "xgboost": 0.1332,
+        "bayes": 0.1403,
+        "markov": 0.1145
+      },
+      "total_count": 161,
+      "recent_10": 2,
+      "current_gap": 4,
+      "max_gap": 38
+    },
+    {
+      "number": 29,
+      "score": 0.1344,
+      "models": {
+        "weighted": 0.1335,
+        "xgboost": 0.1333,
+        "bayes": 0.1194,
+        "markov": 0.1343
+      },
+      "total_count": 157,
+      "recent_10": 1,
+      "current_gap": 5,
+      "max_gap": 34
+    },
+    {
+      "number": 30,
+      "score": 0.1354,
+      "models": {
+        "weighted": 0.1339,
+        "xgboost": 0.1331,
+        "bayes": 0.1167,
+        "markov": 0.1238
+      },
+      "total_count": 158,
+      "recent_10": 0,
+      "current_gap": 28,
+      "max_gap": 41
+    },
+    {
+      "number": 31,
+      "score": 0.1336,
+      "models": {
+        "weighted": 0.1333,
+        "xgboost": 0.1333,
+        "bayes": 0.1272,
+        "markov": 0.1355
+      },
+      "total_count": 172,
+      "recent_10": 1,
+      "current_gap": 1,
+      "max_gap": 29
+    },
+    {
+      "number": 32,
+      "score": 0.1363,
+      "models": {
+        "weighted": 0.1337,
+        "xgboost": 0.1327,
+        "bayes": 0.1185,
+        "markov": 0.1113
+      },
+      "total_count": 148,
+      "recent_10": 1,
+      "current_gap": 3,
+      "max_gap": 41
+    },
+    {
+      "number": 33,
+      "score": 0.1329,
+      "models": {
+        "weighted": 0.1331,
+        "xgboost": 0.1331,
+        "bayes": 0.1289,
+        "markov": 0.1427
       },
       "total_count": 177,
       "recent_10": 2,
-      "current_gap": 1,
+      "current_gap": 2,
       "max_gap": 45
     },
     {
       "number": 34,
-      "score": 0.1318,
+      "score": 0.1308,
       "models": {
-        "weighted": 0.1332,
-        "xgboost": 0.1331,
-        "bayes": 0.1503,
-        "markov": 0.1404
+        "weighted": 0.1331,
+        "xgboost": 0.1325,
+        "bayes": 0.1571,
+        "markov": 0.1419
       },
       "total_count": 188,
       "recent_10": 1,
-      "current_gap": 6,
+      "current_gap": 7,
       "max_gap": 42
     },
     {
       "number": 35,
-      "score": 0.1332,
+      "score": 0.1333,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1334,
-        "bayes": 0.1277,
-        "markov": 0.1416
+        "weighted": 0.1334,
+        "xgboost": 0.133,
+        "bayes": 0.1246,
+        "markov": 0.1431
       },
       "total_count": 164,
       "recent_10": 1,
-      "current_gap": 6,
+      "current_gap": 7,
       "max_gap": 30
     },
     {
       "number": 36,
-      "score": 0.1335,
+      "score": 0.1351,
       "models": {
-        "weighted": 0.1333,
+        "weighted": 0.1332,
         "xgboost": 0.1334,
-        "bayes": 0.1476,
-        "markov": 0.1135
+        "bayes": 0.1278,
+        "markov": 0.1148
       },
       "total_count": 167,
       "recent_10": 2,
-      "current_gap": 1,
+      "current_gap": 2,
       "max_gap": 34
     },
     {
       "number": 37,
-      "score": 0.1325,
+      "score": 0.1313,
       "models": {
         "weighted": 0.1335,
-        "xgboost": 0.1335,
-        "bayes": 0.1363,
-        "markov": 0.1434
+        "xgboost": 0.1337,
+        "bayes": 0.1475,
+        "markov": 0.1449
       },
       "total_count": 174,
       "recent_10": 0,
-      "current_gap": 18,
+      "current_gap": 19,
       "max_gap": 35
     },
     {
       "number": 38,
-      "score": 0.1339,
+      "score": 0.1325,
       "models": {
         "weighted": 0.1333,
-        "xgboost": 0.133,
-        "bayes": 0.1229,
-        "markov": 0.1345
+        "xgboost": 0.1329,
+        "bayes": 0.14,
+        "markov": 0.1359
       },
       "total_count": 175,
       "recent_10": 1,
-      "current_gap": 7,
+      "current_gap": 8,
       "max_gap": 32
     },
     {
       "number": 39,
-      "score": 0.133,
+      "score": 0.1334,
       "models": {
-        "weighted": 0.1335,
-        "xgboost": 0.1333,
-        "bayes": 0.133,
-        "markov": 0.1376
+        "weighted": 0.1336,
+        "xgboost": 0.1334,
+        "bayes": 0.126,
+        "markov": 0.1391
       },
       "total_count": 169,
       "recent_10": 1,
-      "current_gap": 1,
+      "current_gap": 2,
       "max_gap": 48
     },
     {
       "number": 40,
-      "score": 0.1339,
+      "score": 0.1315,
       "models": {
-        "weighted": 0.1333,
-        "xgboost": 0.1331,
-        "bayes": 0.1225,
-        "markov": 0.1342
+        "weighted": 0.1331,
+        "xgboost": 0.1334,
+        "bayes": 0.1483,
+        "markov": 0.1401
       },
-      "total_count": 175,
-      "recent_10": 1,
-      "current_gap": 4,
+      "total_count": 176,
+      "recent_10": 2,
+      "current_gap": 0,
       "max_gap": 59
     },
     {
       "number": 41,
-      "score": 0.1347,
+      "score": 0.1336,
       "models": {
         "weighted": 0.1333,
-        "xgboost": 0.1339,
-        "bayes": 0.118,
-        "markov": 0.1264
+        "xgboost": 0.1337,
+        "bayes": 0.1336,
+        "markov": 0.1278
       },
       "total_count": 153,
       "recent_10": 2,
-      "current_gap": 1,
+      "current_gap": 2,
       "max_gap": 31
     },
     {
       "number": 42,
-      "score": 0.1338,
+      "score": 0.1357,
       "models": {
         "weighted": 0.1332,
-        "xgboost": 0.1334,
-        "bayes": 0.1305,
-        "markov": 0.1271
+        "xgboost": 0.1332,
+        "bayes": 0.1097,
+        "markov": 0.1287
       },
       "total_count": 161,
       "recent_10": 2,
-      "current_gap": 7,
+      "current_gap": 8,
       "max_gap": 36
     },
     {
       "number": 43,
-      "score": 0.1341,
+      "score": 0.1328,
       "models": {
-        "weighted": 0.1333,
+        "weighted": 0.1334,
         "xgboost": 0.1333,
-        "bayes": 0.115,
-        "markov": 0.1412
+        "bayes": 0.1302,
+        "markov": 0.1427
       },
       "total_count": 168,
       "recent_10": 1,
-      "current_gap": 1,
+      "current_gap": 2,
       "max_gap": 38
     },
     {
       "number": 44,
-      "score": 0.1321,
+      "score": 0.1341,
       "models": {
-        "weighted": 0.1334,
-        "xgboost": 0.1335,
-        "bayes": 0.1529,
-        "markov": 0.1317
+        "weighted": 0.1333,
+        "xgboost": 0.1336,
+        "bayes": 0.1226,
+        "markov": 0.1331
       },
       "total_count": 167,
       "recent_10": 1,
-      "current_gap": 3,
+      "current_gap": 4,
       "max_gap": 38
     },
     {
       "number": 45,
-      "score": 0.1315,
+      "score": 0.1309,
       "models": {
-        "weighted": 0.1331,
-        "xgboost": 0.1335,
-        "bayes": 0.1525,
-        "markov": 0.144
+        "weighted": 0.133,
+        "xgboost": 0.1346,
+        "bayes": 0.1512,
+        "markov": 0.1456
       },
       "total_count": 178,
       "recent_10": 3,
-      "current_gap": 0,
+      "current_gap": 1,
       "max_gap": 38
     }
   ],
   "backtest": {
     "rounds_tested": 200,
-    "avg_matches": 0.822,
+    "avg_matches": 0.799,
     "random_avg_matches": 0.8,
     "hit3_rate": 0.027,
     "random_hit3_rate": 0.0238,
-    "logloss": 0.39275,
+    "logloss": 0.39273,
     "random_logloss": 0.3927,
     "beats_random": false
   },
@@ -744,89 +744,89 @@
     "base": "ensemble",
     "optimizer": "coverage4",
     "reason": "어떤 방법도 무작위보다 유의하게 좋지 않아 기본값(ensemble)을 사용",
-    "p_any_ge3": 0.111867,
-    "p_any_ge4": 0.0069542
+    "p_any_ge3": 0.112761,
+    "p_any_ge4": 0.0069586
   },
   "sets": {
     "5": [
       {
         "rank": 1,
         "numbers": [
-          9,
-          19,
+          7,
+          16,
+          22,
           23,
-          31,
-          32,
-          38
+          30,
+          34
         ],
-        "fitness": 0.8086,
-        "score_sum": 0.8086,
-        "sum": 152,
-        "odd_even": "4:2",
-        "low_high": "2:4"
+        "fitness": 0.8126,
+        "score_sum": 0.8126,
+        "sum": 132,
+        "odd_even": "2:4",
+        "low_high": "3:3"
       },
       {
         "rank": 2,
         "numbers": [
-          3,
-          11,
-          16,
-          23,
-          32,
-          45
+          5,
+          7,
+          9,
+          22,
+          35,
+          44
         ],
-        "fitness": 0.8068,
-        "score_sum": 0.8068,
-        "sum": 130,
+        "fitness": 0.8101,
+        "score_sum": 0.8101,
+        "sum": 122,
         "odd_even": "4:2",
-        "low_high": "3:3"
+        "low_high": "4:2"
       },
       {
         "rank": 3,
         "numbers": [
-          6,
-          14,
-          23,
-          35,
-          40,
-          41
+          4,
+          9,
+          10,
+          22,
+          37,
+          42
         ],
-        "fitness": 0.805,
-        "score_sum": 0.805,
-        "sum": 159,
-        "odd_even": "3:3",
-        "low_high": "2:4"
+        "fitness": 0.8095,
+        "score_sum": 0.8095,
+        "sum": 124,
+        "odd_even": "2:4",
+        "low_high": "4:2"
       },
       {
         "rank": 4,
         "numbers": [
-          4,
+          2,
           6,
           10,
-          15,
-          25,
-          43
+          23,
+          33,
+          35
         ],
-        "fitness": 0.8027,
-        "score_sum": 0.8027,
-        "sum": 103,
+        "fitness": 0.8048,
+        "score_sum": 0.8048,
+        "sum": 109,
         "odd_even": "3:3",
-        "low_high": "4:2"
+        "low_high": "3:3"
       },
       {
         "rank": 5,
         "numbers": [
           4,
-          11,
+          5,
           19,
-          25,
-          38,
-          40
+          24,
+          30,
+          36
         ],
-        "fitness": 0.8022,
-        "score_sum": 0.8022,
-        "sum": 137,
-        "odd_even": "3:3",
+        "fitness": 0.8027,
+        "score_sum": 0.8027,
+        "sum": 118,
+        "odd_even": "2:4",
         "low_high": "3:3"
       }
     ],
@@ -836,160 +836,160 @@
         "numbers": [
           9,
           16,
-          21,
+          22,
           23,
           32,
-          41
+          36
         ],
-        "fitness": 0.8157,
-        "score_sum": 0.8157,
-        "sum": 142,
-        "odd_even": "4:2",
+        "fitness": 0.8226,
+        "score_sum": 0.8226,
+        "sum": 138,
+        "odd_even": "2:4",
         "low_high": "3:3"
       },
       {
         "rank": 2,
         "numbers": [
-          4,
-          6,
-          8,
+          5,
           25,
-          40,
-          43
+          29,
+          30,
+          42,
+          44
         ],
-        "fitness": 0.8051,
-        "score_sum": 0.8051,
-        "sum": 126,
-        "odd_even": "2:4",
-        "low_high": "3:3"
+        "fitness": 0.809,
+        "score_sum": 0.809,
+        "sum": 175,
+        "odd_even": "3:3",
+        "low_high": "1:5"
       },
       {
         "rank": 3,
         "numbers": [
           2,
-          10,
-          16,
-          26,
-          27,
-          43
+          7,
+          9,
+          11,
+          30,
+          39
         ],
-        "fitness": 0.804,
-        "score_sum": 0.804,
-        "sum": 124,
-        "odd_even": "2:4",
-        "low_high": "3:3"
+        "fitness": 0.8061,
+        "score_sum": 0.8061,
+        "sum": 98,
+        "odd_even": "4:2",
+        "low_high": "4:2"
       },
       {
         "rank": 4,
         "numbers": [
           4,
+          16,
           17,
-          32,
-          36,
-          39,
-          42
+          20,
+          25,
+          33
         ],
-        "fitness": 0.8031,
-        "score_sum": 0.8031,
-        "sum": 170,
-        "odd_even": "2:4",
-        "low_high": "2:4"
+        "fitness": 0.8049,
+        "score_sum": 0.8049,
+        "sum": 115,
+        "odd_even": "3:3",
+        "low_high": "4:2"
       },
       {
         "rank": 5,
         "numbers": [
           2,
-          7,
-          29,
-          30,
-          38,
-          42
+          4,
+          8,
+          28,
+          31,
+          41
         ],
-        "fitness": 0.8022,
-        "score_sum": 0.8022,
-        "sum": 148,
+        "fitness": 0.8031,
+        "score_sum": 0.8031,
+        "sum": 114,
         "odd_even": "2:4",
-        "low_high": "2:4"
+        "low_high": "3:3"
       },
       {
         "rank": 6,
         "numbers": [
-          3,
-          14,
-          23,
-          25,
-          38,
-          45
+          10,
+          20,
+          21,
+          26,
+          35,
+          39
         ],
-        "fitness": 0.8008,
-        "score_sum": 0.8008,
-        "sum": 148,
-        "odd_even": "4:2",
-        "low_high": "2:4"
+        "fitness": 0.7998,
+        "score_sum": 0.7998,
+        "sum": 151,
+        "odd_even": "3:3",
+        "low_high": "3:3"
       },
       {
         "rank": 7,
         "numbers": [
-          11,
-          22,
-          26,
+          3,
+          14,
+          18,
+          23,
           28,
-          35,
-          36
+          42
         ],
-        "fitness": 0.8002,
-        "score_sum": 0.8002,
-        "sum": 158,
+        "fitness": 0.7991,
+        "score_sum": 0.7991,
+        "sum": 128,
         "odd_even": "2:4",
-        "low_high": "2:4"
+        "low_high": "3:3"
       },
       {
         "rank": 8,
         "numbers": [
-          5,
-          10,
-          20,
-          31,
+          6,
+          7,
+          27,
           33,
-          39
+          38,
+          43
         ],
-        "fitness": 0.7976,
-        "score_sum": 0.7976,
-        "sum": 138,
+        "fitness": 0.7964,
+        "score_sum": 0.7964,
+        "sum": 154,
         "odd_even": "4:2",
-        "low_high": "3:3"
+        "low_high": "2:4"
       },
       {
         "rank": 9,
         "numbers": [
-          12,
-          15,
+          1,
+          11,
+          17,
           19,
-          27,
-          37,
-          44
+          24,
+          40
         ],
-        "fitness": 0.7937,
-        "score_sum": 0.7937,
-        "sum": 154,
+        "fitness": 0.7912,
+        "score_sum": 0.7912,
+        "sum": 112,
         "odd_even": "4:2",
-        "low_high": "3:3"
+        "low_high": "4:2"
       },
       {
         "rank": 10,
         "numbers": [
-          1,
+          12,
           13,
-          17,
-          18,
-          24,
-          34
+          15,
+          34,
+          37,
+          45
         ],
-        "fitness": 0.7911,
-        "score_sum": 0.7911,
-        "sum": 107,
-        "odd_even": "3:3",
-        "low_high": "4:2"
+        "fitness": 0.7869,
+        "score_sum": 0.7869,
+        "sum": 156,
+        "odd_even": "4:2",
+        "low_high": "3:3"
       }
     ],
     "20": [
@@ -998,320 +998,320 @@
         "numbers": [
           9,
           16,
-          21,
+          22,
           23,
           32,
-          41
+          36
         ],
-        "fitness": 0.8157,
-        "score_sum": 0.8157,
-        "sum": 142,
-        "odd_even": "4:2",
+        "fitness": 0.8226,
+        "score_sum": 0.8226,
+        "sum": 138,
+        "odd_even": "2:4",
         "low_high": "3:3"
       },
       {
         "rank": 2,
         "numbers": [
-          4,
-          6,
-          8,
+          5,
           25,
-          40,
-          43
+          29,
+          30,
+          42,
+          44
         ],
-        "fitness": 0.8051,
-        "score_sum": 0.8051,
-        "sum": 126,
-        "odd_even": "2:4",
-        "low_high": "3:3"
+        "fitness": 0.809,
+        "score_sum": 0.809,
+        "sum": 175,
+        "odd_even": "3:3",
+        "low_high": "1:5"
       },
       {
         "rank": 3,
         "numbers": [
           2,
-          10,
-          16,
-          26,
-          27,
-          43
+          7,
+          9,
+          11,
+          30,
+          39
         ],
-        "fitness": 0.804,
-        "score_sum": 0.804,
-        "sum": 124,
-        "odd_even": "2:4",
-        "low_high": "3:3"
+        "fitness": 0.8061,
+        "score_sum": 0.8061,
+        "sum": 98,
+        "odd_even": "4:2",
+        "low_high": "4:2"
       },
       {
         "rank": 4,
         "numbers": [
-          8,
-          10,
-          13,
-          23,
-          30,
-          36
+          4,
+          16,
+          17,
+          20,
+          25,
+          33
         ],
-        "fitness": 0.804,
-        "score_sum": 0.804,
-        "sum": 120,
-        "odd_even": "2:4",
-        "low_high": "3:3"
+        "fitness": 0.8049,
+        "score_sum": 0.8049,
+        "sum": 115,
+        "odd_even": "3:3",
+        "low_high": "4:2"
       },
       {
         "rank": 5,
         "numbers": [
-          4,
-          17,
-          32,
-          36,
-          39,
-          42
+          5,
+          8,
+          10,
+          22,
+          24,
+          43
         ],
-        "fitness": 0.8031,
-        "score_sum": 0.8031,
-        "sum": 170,
+        "fitness": 0.8042,
+        "score_sum": 0.8042,
+        "sum": 112,
         "odd_even": "2:4",
-        "low_high": "2:4"
+        "low_high": "4:2"
       },
       {
         "rank": 6,
         "numbers": [
           5,
-          6,
-          9,
-          28,
-          30,
-          37
+          7,
+          12,
+          20,
+          23,
+          41
         ],
-        "fitness": 0.8025,
-        "score_sum": 0.8025,
-        "sum": 115,
-        "odd_even": "3:3",
-        "low_high": "3:3"
+        "fitness": 0.8039,
+        "score_sum": 0.8039,
+        "sum": 108,
+        "odd_even": "4:2",
+        "low_high": "4:2"
       },
       {
         "rank": 7,
         "numbers": [
           2,
-          7,
-          29,
-          30,
-          38,
-          42
+          4,
+          8,
+          28,
+          31,
+          41
         ],
-        "fitness": 0.8022,
-        "score_sum": 0.8022,
-        "sum": 148,
+        "fitness": 0.8031,
+        "score_sum": 0.8031,
+        "sum": 114,
         "odd_even": "2:4",
-        "low_high": "2:4"
+        "low_high": "3:3"
       },
       {
         "rank": 8,
         "numbers": [
           4,
-          5,
-          19,
-          26,
-          38,
-          41
+          10,
+          11,
+          32,
+          42,
+          45
         ],
-        "fitness": 0.8019,
-        "score_sum": 0.8019,
-        "sum": 133,
-        "odd_even": "3:3",
+        "fitness": 0.8026,
+        "score_sum": 0.8026,
+        "sum": 144,
+        "odd_even": "2:4",
         "low_high": "3:3"
       },
       {
         "rank": 9,
         "numbers": [
-          2,
-          18,
-          21,
-          25,
-          28,
-          39
+          6,
+          19,
+          29,
+          32,
+          35,
+          41
         ],
-        "fitness": 0.8014,
-        "score_sum": 0.8014,
-        "sum": 133,
-        "odd_even": "3:3",
-        "low_high": "3:3"
+        "fitness": 0.8019,
+        "score_sum": 0.8019,
+        "sum": 162,
+        "odd_even": "4:2",
+        "low_high": "2:4"
       },
       {
         "rank": 10,
         "numbers": [
-          8,
-          19,
-          21,
-          22,
+          1,
+          28,
           29,
-          33
+          33,
+          36,
+          39
         ],
-        "fitness": 0.8013,
-        "score_sum": 0.8013,
-        "sum": 132,
+        "fitness": 0.8014,
+        "score_sum": 0.8014,
+        "sum": 166,
         "odd_even": "4:2",
-        "low_high": "4:2"
+        "low_high": "1:5"
       },
       {
         "rank": 11,
         "numbers": [
-          3,
-          14,
-          23,
-          25,
-          38,
-          45
+          1,
+          8,
+          16,
+          18,
+          30,
+          37
         ],
-        "fitness": 0.8008,
-        "score_sum": 0.8008,
-        "sum": 148,
-        "odd_even": "4:2",
-        "low_high": "2:4"
+        "fitness": 0.8007,
+        "score_sum": 0.8007,
+        "sum": 110,
+        "odd_even": "2:4",
+        "low_high": "4:2"
       },
       {
         "rank": 12,
         "numbers": [
-          11,
-          22,
-          26,
-          28,
-          35,
-          36
-        ],
-        "fitness": 0.8002,
-        "score_sum": 0.8002,
-        "sum": 158,
-        "odd_even": "2:4",
-        "low_high": "2:4"
-      },
-      {
-        "rank": 13,
-        "numbers": [
-          7,
           15,
-          20,
-          35,
-          40,
-          41
+          21,
+          27,
+          31,
+          36,
+          44
         ],
         "fitness": 0.8,
         "score_sum": 0.8,
-        "sum": 158,
-        "odd_even": "4:2",
-        "low_high": "3:3"
-      },
-      {
-        "rank": 14,
-        "numbers": [
-          9,
-          14,
-          22,
-          24,
-          42,
-          43
-        ],
-        "fitness": 0.7999,
-        "score_sum": 0.7999,
-        "sum": 154,
-        "odd_even": "2:4",
-        "low_high": "3:3"
-      },
-      {
-        "rank": 15,
-        "numbers": [
-          1,
-          6,
-          12,
-          29,
-          32,
-          45
-        ],
-        "fitness": 0.799,
-        "score_sum": 0.799,
-        "sum": 125,
-        "odd_even": "3:3",
-        "low_high": "3:3"
-      },
-      {
-        "rank": 16,
-        "numbers": [
-          3,
-          11,
-          16,
-          31,
-          34,
-          44
-        ],
-        "fitness": 0.7981,
-        "score_sum": 0.7981,
-        "sum": 139,
-        "odd_even": "3:3",
-        "low_high": "3:3"
-      },
-      {
-        "rank": 17,
-        "numbers": [
-          5,
-          10,
-          20,
-          31,
-          33,
-          39
-        ],
-        "fitness": 0.7976,
-        "score_sum": 0.7976,
-        "sum": 138,
-        "odd_even": "4:2",
-        "low_high": "3:3"
-      },
-      {
-        "rank": 18,
-        "numbers": [
-          11,
-          18,
-          27,
-          33,
-          40,
-          45
-        ],
-        "fitness": 0.7954,
-        "score_sum": 0.7954,
         "sum": 174,
         "odd_even": "4:2",
         "low_high": "2:4"
       },
       {
-        "rank": 19,
+        "rank": 13,
         "numbers": [
-          12,
-          15,
-          19,
-          27,
-          37,
-          44
+          10,
+          20,
+          21,
+          26,
+          35,
+          39
         ],
-        "fitness": 0.7937,
-        "score_sum": 0.7937,
+        "fitness": 0.7998,
+        "score_sum": 0.7998,
+        "sum": 151,
+        "odd_even": "3:3",
+        "low_high": "3:3"
+      },
+      {
+        "rank": 14,
+        "numbers": [
+          2,
+          3,
+          22,
+          25,
+          34,
+          35
+        ],
+        "fitness": 0.7995,
+        "score_sum": 0.7995,
+        "sum": 121,
+        "odd_even": "3:3",
+        "low_high": "3:3"
+      },
+      {
+        "rank": 15,
+        "numbers": [
+          3,
+          14,
+          18,
+          23,
+          28,
+          42
+        ],
+        "fitness": 0.7991,
+        "score_sum": 0.7991,
+        "sum": 128,
+        "odd_even": "2:4",
+        "low_high": "3:3"
+      },
+      {
+        "rank": 16,
+        "numbers": [
+          9,
+          13,
+          14,
+          26,
+          38,
+          40
+        ],
+        "fitness": 0.7972,
+        "score_sum": 0.7972,
+        "sum": 140,
+        "odd_even": "2:4",
+        "low_high": "3:3"
+      },
+      {
+        "rank": 17,
+        "numbers": [
+          6,
+          7,
+          27,
+          33,
+          38,
+          43
+        ],
+        "fitness": 0.7964,
+        "score_sum": 0.7964,
         "sum": 154,
         "odd_even": "4:2",
+        "low_high": "2:4"
+      },
+      {
+        "rank": 18,
+        "numbers": [
+          12,
+          17,
+          18,
+          26,
+          43,
+          44
+        ],
+        "fitness": 0.7938,
+        "score_sum": 0.7938,
+        "sum": 160,
+        "odd_even": "2:4",
         "low_high": "3:3"
+      },
+      {
+        "rank": 19,
+        "numbers": [
+          1,
+          11,
+          17,
+          19,
+          24,
+          40
+        ],
+        "fitness": 0.7912,
+        "score_sum": 0.7912,
+        "sum": 112,
+        "odd_even": "4:2",
+        "low_high": "4:2"
       },
       {
         "rank": 20,
         "numbers": [
-          1,
+          12,
           13,
-          17,
-          18,
-          24,
-          34
+          15,
+          34,
+          37,
+          45
         ],
-        "fitness": 0.7911,
-        "score_sum": 0.7911,
-        "sum": 107,
-        "odd_even": "3:3",
-        "low_high": "4:2"
+        "fitness": 0.7869,
+        "score_sum": 0.7869,
+        "sum": 156,
+        "odd_even": "4:2",
+        "low_high": "3:3"
       }
     ]
   },
@@ -1376,7 +1376,7 @@
     ],
     "pair_shrinkage_k": 1000.0
   },
-  "strategy": "목표는 4등 이상(4개 이상 일치)입니다. ensemble 점수(번호별 확률: 빈도·간격·이월·이웃·마르코프 등 결합)와 인기 패턴 감점, 번호 쌍 동반 출현(궁합) 항은 검증에서 효과가 없어 가중치 0 으로 둔 적합도 상위 조합에서, 게임끼리 번호를 최대 3개까지만 공유하도록 묶음을 만듭니다. 공유를 3개로 제한하면 두 게임이 같은 4개 번호로 동시에 4등이 되는 중복이 없어 '적어도 한 게임 4개 이상 일치' 확률이 이론 상한에 가까워집니다. 10·20게임 세트는 45개 번호를 고르게 나눠 쓰고 게임끼리 번호를 1개까지만 공유하게 해, 같은 번호가 여러 게임에 몰려 한꺼번에 빗나가는 일을 줄입니다(점수는 동점일 때만 반영). 이렇게 해도 바뀌는 것은 '적어도 한 게임' 확률뿐이고, 그 대신 여러 게임이 동시에 맞을 확률은 줄어듭니다. 5게임 4개 이상 일치 커버리지 최적화(적어도 한 게임 4개 이상 일치 확률 0.695%, 3개 이상 11.2%), 10게임 번호 고르게 분산(게임 간 공유 1개 이하)(적어도 한 게임 4개 이상 일치 확률 1.393%, 3개 이상 23.0%), 20게임 번호 고르게 분산(게임 간 공유 1개 이하)(적어도 한 게임 4개 이상 일치 확률 2.787%, 3개 이상 42.6%). 단, 게임 하나가 맞을 확률(4개 이상 0.139%, 3개 이상 2.38%)과 기대 당첨 게임 수는 어떤 번호든 같으며, 백테스트에서 무작위보다 유의하게 나은 번호 선택 방법은 확인되지 않았습니다. 과거 1등 조합은 제외합니다.",
+  "strategy": "목표는 4등 이상(4개 이상 일치)입니다. ensemble 점수(번호별 확률: 빈도·간격·이월·이웃·마르코프 등 결합)와 인기 패턴 감점, 번호 쌍 동반 출현(궁합) 항은 검증에서 효과가 없어 가중치 0 으로 둔 적합도 상위 조합에서, 게임끼리 번호를 최대 3개까지만 공유하도록 묶음을 만듭니다. 공유를 3개로 제한하면 두 게임이 같은 4개 번호로 동시에 4등이 되는 중복이 없어 '적어도 한 게임 4개 이상 일치' 확률이 이론 상한에 가까워집니다. 10·20게임 세트는 45개 번호를 고르게 나눠 쓰고 게임끼리 번호를 1개까지만 공유하게 해, 같은 번호가 여러 게임에 몰려 한꺼번에 빗나가는 일을 줄입니다(점수는 동점일 때만 반영). 이렇게 해도 바뀌는 것은 '적어도 한 게임' 확률뿐이고, 그 대신 여러 게임이 동시에 맞을 확률은 줄어듭니다. 5게임 4개 이상 일치 커버리지 최적화(적어도 한 게임 4개 이상 일치 확률 0.696%, 3개 이상 11.3%), 10게임 번호 고르게 분산(게임 간 공유 1개 이하)(적어도 한 게임 4개 이상 일치 확률 1.393%, 3개 이상 23.0%), 20게임 번호 고르게 분산(게임 간 공유 1개 이하)(적어도 한 게임 4개 이상 일치 확률 2.787%, 3개 이상 42.6%). 단, 게임 하나가 맞을 확률(4개 이상 0.139%, 3개 이상 2.38%)과 기대 당첨 게임 수는 어떤 번호든 같으며, 백테스트에서 무작위보다 유의하게 나은 번호 선택 방법은 확인되지 않았습니다. 과거 1등 조합은 제외합니다.",
   "pair_lift": [
     [
       1.0,
